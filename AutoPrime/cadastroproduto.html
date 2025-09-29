@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-br" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<style>
+.upload-box {
+  width: 329px;
+  height: 70px;
+  background: #ffffff;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background .18s;
+  padding: 0;
+  box-sizing: border-box;
+  font-size: 0;
+  margin-left:22px;
+}
+
+/* ajuste o tamanho aqui (troque 48px para o que quiser) */
+.upload-box .upload-icon {
+  width: 48px;
+  height: 48px;
+  display: block;
+  flex-shrink: 0;
+}
+input[type="file"] { display: none; }
+</style>
+
+
+    <title>Login AutoPrime</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+
+      <style>
+    .password-container {
+      position: relative;
+      width: 100%;
+    }
+
+    .toggle-password {
+      position: absolute;
+      top: 20px;
+      right: 32px;
+      transform: translateY(-50%);
+      cursor: pointer;
+      width: 22px;
+      height: 22px;
+      fill: #555;
+    }
+  </style>
+</head>
+<body class="body-cadastroproduto">
+
+  <a class="logo-cadastro" href="indexvendedor.html" src="assets/img/Ariel.png" alt="Logo AutoPrime"></a>
+
+
+  <div class="div-cdtproduto">
+
+        <h1 class="tit-cadastro">Cadastrar Produto</h1>
+
+    <form id="form-produto">
+          <input style="margin-left: 22px;" id="nome" class="input-cadastro" type="text" name="nome" placeholder="Nome" required>
+          <input style="margin-left: 22px;" id="descricao" class="input-cadastro" type="text" name="descricao" placeholder="Descrição" required>
+          <input style="margin-left: 22px;" id="preco" class="input-cadastro" type="number" name="preco" placeholder="Preço" required>
+          <input style="margin-left: 22px;" id="acabamento" class="input-cadastro" type="text" name="acabamento" placeholder="Acabamento" required>
+
+          <select  id="marca" class="input-cadastro" style="width: 329px; margin-left: 22px;" name="marca" required>
+            <option value="" disabled selected>Marca</option>
+            <option value="toyota">Toyota</option>
+            <option value="chevrolet">Chevrolet</option>
+            <option value="ram">RAM</option>
+            <option value="jeep">Jeep</option>
+            <option value="fiat">Fiat</option>
+            <option value="nissan">Nissan</option>
+
+          </select>
+
+          <p style="margin-left: 30px;" class="p-produto">Imagens</p>
+
+          <div class="upload-container">
+            <label for="file-upload" class="upload-box" aria-label="Adicionar imagem">
+              <!-- SVG SEM width/height inline — usa viewBox para escalar corretamente -->
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="upload-icon" role="img" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" fill="none" stroke="black" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                <polyline points="17 8 12 3 7 8" fill="none" stroke="black" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                <line x1="12" y1="3" x2="12" y2="15" fill="none" stroke="black" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </label>
+            <input id="file-upload" type="file" accept="image/*">
+          </div>
+
+
+          <button id="btn-cadastro" style="margin-left: 114px; margin-top: 10px;" class="btn-cadastro center" type="submit">Cadastre-se</button>
+
+
+
+
+    </form>
+  </div>
+        <p style="margin-top: 5px;" class="sub-p">Não vai cadastrar um Produto? 
+        <a style="font-weight: 700; color: white;" href="indexvendedor.html">Voltar</a>
+      </p>
+</body>
+</html>
